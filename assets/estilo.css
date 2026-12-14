@@ -307,7 +307,7 @@ footer .logo b{font-size:1.3rem}
   .hero .wrap,.ba-grid,.reel .wrap,.quiz-box,.faq-grid,.contact-grid,.duo{grid-template-columns:1fr}
   .hero{padding-top:110px}
   .hero .wrap{gap:50px}
-  .portrait{width:min(220px,60%);order:-1}
+  .portrait{width:min(300px,78%);order:-1}
   .badge{left:-22px;bottom:-4px;padding:9px 14px}.badge b{font-size:1.25rem}.badge span{font-size:.64rem}
   .badge2{left:auto;bottom:auto;right:-22px;top:-2px}
   .scroll-cue{display:none}
@@ -370,7 +370,7 @@ footer .logo b{font-size:1.3rem}
 .stat b .preencher{display:inline-block;margin-top:0;font-size:1.05rem;vertical-align:middle;color:#5a4300}
 
 /* primeira tela no celular: foto menor e espaços mais justos para o botão aparecer sem rolar */
-@media (max-width:900px){
+@media (max-width:600px){
   .hero{padding-top:92px;padding-bottom:70px}
   .hero .wrap{gap:20px}
   .portrait{width:min(160px,46%)}
@@ -379,4 +379,14 @@ footer .logo b{font-size:1.3rem}
   .hero p{margin-bottom:22px}
   .badge{left:-78px;bottom:2px;padding:7px 12px}.badge b{font-size:1.1rem}.badge span{font-size:.6rem}
   .badge2{left:auto;bottom:auto;right:-78px;top:6px}
+}
+
+/* primeira tela no computador e no tablet deitado: título em 3 linhas, foto alinhada ao texto e botão visível sem rolar */
+@media (min-width:901px){
+  .hero{padding:112px 0 72px}
+  .hero h1{font-size:clamp(3.2rem,min(6.6vw,11.5vh),5.4rem);margin:18px 0 22px}
+  .hero p{margin-bottom:30px}
+  .hero .chips{margin-top:28px}
+  .hero .dent-link{margin-top:22px}
+  .portrait{width:min(400px,100%,52vh)}
 }
