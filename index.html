@@ -30,16 +30,17 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/estilo.css?v=4">
+<link rel="stylesheet" href="assets/estilo.css?v=5">
 </head>
 <body>
 
 <nav id="nav"><div class="wrap">
-  <a href="#topo" class="logo"><b>Emília Fonsêca</b><span>Facetas em Resina</span></a>
+  <a href="#topo" class="logo"><i class="mono" aria-hidden="true">E</i><span class="logo-t"><b>Emília Fonsêca</b><span>Facetas em Resina</span></span></a>
   <div class="links">
     <a href="#resultados">Resultados</a><a href="#tecnica">Técnica DNH</a><a href="#jornada">Jornada</a><a href="cursos.html">Cursos</a><a href="#duvidas">Dúvidas</a>
-    <a href="#agendar" class="btn btn-gold">Agendar avaliação</a>
+    <a href="#agendar" class="btn btn-gold">Agendar avaliação <svg class="ic-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17M12 13v4M10 15h4"/></svg></a>
   </div>
+  <a class="nav-wa" href="#" data-wa="Olá! Vim pelo site e gostaria de agendar uma avaliação." aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zM20.3 3.7A11.7 11.7 0 0 0 12 .3C5.5.3.3 5.5.3 12c0 2.1.5 4.1 1.6 5.9L.2 24l6.3-1.6c1.7.9 3.6 1.4 5.6 1.4 6.5 0 11.7-5.2 11.7-11.7 0-3.1-1.2-6.1-3.5-8.4z"/></svg></a>
   <button type="button" class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><i></i><i></i></button>
 </div></nav>
 <div class="drawer" id="drawer">
@@ -57,8 +58,9 @@
         <a class="btn btn-gold" href="#agendar">Agendar minha avaliação <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn btn-ghost" href="#resultados">Ver transformações</a>
       </div>
+      <div class="hero-note">Cada caso é avaliado individualmente. Os resultados variam de pessoa para pessoa.</div>
       <a href="cursos.html" class="dent-link">É dentista? Conheça os cursos e a Mentoria VIP <span>→</span></a>
-      <div class="chips"><span class="chip">Teresina-PI</span><span class="chip">Criadora da Técnica DNH</span><span class="chip">Mentora em facetas</span></div>
+      <div class="facts"><div><small>Criadora da</small><b>Técnica DNH</b></div><div><small>Atendimento em</small><b>Teresina-PI</b></div><div><small>Mentora em</small><b>facetas em resina</b></div></div>
     </div>
     <div class="portrait">
       <div class="ring"></div>
@@ -75,10 +77,21 @@
   <span>Facetas em resina</span><span>Técnica DNH</span><span>Sorrisos naturais</span><span>Harmonia facial</span><span>Mentoria VIP</span>
 </div></div>
 
+<section class="abordagem" id="abordagem">
+  <div class="wrap">
+    <div class="eyebrow sec rv">Nossa abordagem</div>
+    <p class="manifesto" id="manifesto">Nada de sorriso padrão. Cada faceta é planejada para o seu rosto, os seus lábios e a sua personalidade — <em>delicada, natural e harmônica.</em></p>
+    <div class="abordagem-pe rv">
+      <p>O resultado começa na avaliação: fotos e análise do rosto para desenhar um sorriso feito sob medida.</p>
+      <a class="btn btn-ghost" href="#jornada">Ver a jornada</a>
+    </div>
+  </div>
+</section>
+
 <section id="resultados">
   <div class="wrap">
     <div class="head rv">
-      <div><div class="eyebrow">Antes &amp; depois</div><h2>Arraste e veja a <em>transformação</em></h2></div>
+      <div><div class="eyebrow sec"><span class="num">01</span>Antes &amp; depois</div><h2>Arraste e veja a <em>transformação</em></h2></div>
       <div class="tabs" id="tabs"><button type="button" class="on" data-i="0">Caso 01</button><button type="button" data-i="1">Caso 02</button><button type="button" data-i="2">Caso 03</button></div>
     </div>
     <div class="ba-grid rv d1">
@@ -95,7 +108,7 @@
   <div class="wrap sobre-grid">
     <figure class="sobre-foto rv"><img src="assets/dra-emilia-sobre.jpg?v=2" width="520" height="650" style="height:auto;aspect-ratio:4/5" loading="lazy" decoding="async" alt="Dra. Emília Fonsêca"></figure>
     <div class="rv d1">
-      <div class="eyebrow">Sobre a doutora</div>
+      <div class="eyebrow sec"><span class="num">02</span>Sobre a doutora</div>
       <h2>Quem é a <em>Dra. Emília</em></h2>
       <p class="lead">Cirurgiã-dentista em Teresina-PI, criadora da Técnica DNH e mentora de dentistas em facetas em resina. Cada sorriso que ela assina segue os mesmos três valores: delicado, natural e harmônico.</p>
       <div class="sobre-cred">
@@ -115,7 +128,7 @@
 <section class="dnh" id="tecnica">
   <div class="big-letters">DNH</div>
   <div class="wrap">
-    <div class="rv"><div class="eyebrow">Técnica autoral</div><h2>A Técnica <em>DNH</em></h2>
+    <div class="rv"><div class="eyebrow sec"><span class="num">03</span>Técnica autoral</div><h2>A Técnica <em>DNH</em></h2>
     <p class="lead" style="margin-top:18px">Criada pela Dra. Emília, a técnica traduz em cada sorriso os três valores que guiam o trabalho dela.</p></div>
     <div class="pillars">
       <div class="pillar rv d1"><div class="L">D</div><h3>Delicado</h3><p>Formas suaves e proporcionais, sem aspecto volumoso ou artificial.</p></div>
@@ -141,7 +154,7 @@
   <div class="st-nav"><button id="stPrev" type="button" aria-label="Anterior"></button><button id="stNext" type="button" aria-label="Próximo"></button></div>
 </div>
     <div class="rv d1">
-      <div class="eyebrow">Resultado real</div>
+      <div class="eyebrow sec"><span class="num">04</span>Resultado real</div>
       <h2>Brilho, textura e <em>leveza</em> em movimento</h2>
       <p class="lead" style="margin-top:20px">Foto não mostra tudo. No vídeo dá pra ver como a luz passa pelas facetas — do jeito que acontece com um dente natural. Toque nas laterais para avançar, segure para pausar e toque duas vezes para curtir.</p>
       <div class="stats">
@@ -157,7 +170,7 @@
 <section class="cursos cur-teaser" id="cursos">
   <div class="wrap">
     <div class="cur-head rv">
-      <div class="eyebrow">Para cirurgiões-dentistas</div>
+      <div class="eyebrow sec"><span class="num">05</span>Para cirurgiões-dentistas</div>
       <h2>Aprenda a Técnica <em>DNH</em> com quem criou</h2>
       <p class="lead">Cursos presenciais e mentoria para dentistas que querem entregar facetas em resina delicadas, naturais e harmônicas — da teoria ao paciente real.</p>
       <a class="btn btn-gold" href="cursos.html">Conhecer os cursos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -173,7 +186,7 @@
 
 <section class="steps" id="jornada">
   <div class="wrap">
-    <div class="rv"><div class="eyebrow">Sua jornada</div><h2>Do primeiro contato ao <em>novo sorriso</em></h2></div>
+    <div class="rv"><div class="eyebrow sec"><span class="num">06</span>Sua jornada</div><h2>Do primeiro contato ao <em>novo sorriso</em></h2></div>
     <div class="timeline">
       <div class="step rv"><h3>Avaliação</h3><p>Conversa sobre o que te incomoda e o que você sonha para o seu sorriso.</p></div>
       <div class="step rv d1"><h3>Planejamento</h3><p>Fotos e análise do rosto para desenhar um sorriso feito sob medida.</p></div>
@@ -187,7 +200,7 @@
   <div class="wrap">
     <div class="quiz-box rv">
       <div>
-        <div class="eyebrow">Teste rápido · 30 segundos</div>
+        <div class="eyebrow sec"><span class="num">07</span>Teste rápido · 30 segundos</div>
         <h2 style="font-size:clamp(2rem,4.5vw,3rem);margin-top:14px">Descubra o caminho para o <em>seu</em> sorriso</h2>
         <p class="lead" style="margin-top:16px">Responda 3 perguntas e envie direto para a equipe da Dra. Emília pelo WhatsApp.</p>
       </div>
@@ -198,7 +211,7 @@
 
 <section style="padding-top:0">
   <div class="wrap">
-    <div class="rv"><div class="eyebrow">Detalhes que fazem diferença</div><h2>Arte em <em>cada</em> dente</h2></div>
+    <div class="rv"><div class="eyebrow sec"><span class="num">08</span>Detalhes que fazem diferença</div><h2>Arte em <em>cada</em> dente</h2></div>
     <div class="gallery" id="gal">
       <button type="button" class="rv"><img src="assets/galeria-1.jpg" width="391" height="435" loading="lazy" decoding="async" alt="Detalhe de facetas em resina"></button>
       <button type="button" class="rv d1"><img src="assets/galeria-2.jpg" width="390" height="435" loading="lazy" decoding="async" alt="Facetas em resina vista lateral"></button>
@@ -226,7 +239,7 @@
 
 <section style="padding-top:0" id="duvidas">
   <div class="wrap faq-grid">
-    <div class="rv"><div class="eyebrow">Dúvidas frequentes</div><h2>Tudo o que você <em>quer saber</em></h2>
+    <div class="rv"><div class="eyebrow sec"><span class="num">09</span>Dúvidas frequentes</div><h2>Tudo o que você <em>quer saber</em></h2>
       <p class="lead" style="margin-top:18px">Não encontrou sua dúvida? Fale com a equipe pelo WhatsApp.</p></div>
     <div class="faq-list rv d1" id="faqs"></div>
   </div>
@@ -235,7 +248,7 @@
 <section class="contact" id="agendar">
   <div class="wrap contact-grid">
     <div class="rv">
-      <div class="eyebrow">Agende sua avaliação</div>
+      <div class="eyebrow sec"><span class="num">10</span>Agende sua avaliação</div>
       <h2>Seu novo sorriso começa com <em>uma conversa</em></h2>
       <div class="info">
         <div><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><div><small>WhatsApp</small><a href="#" data-wa="Olá! Gostaria de agendar uma avaliação.">(89) 99435-2670</a></div></div>
@@ -410,6 +423,14 @@ const waBub=document.getElementById('waBub');const fUpd=()=>waBub.textContent=fB
 ['fNome','fObj','fPer','fMsg'].forEach(id=>{const el=document.getElementById(id);el.addEventListener('input',fUpd);el.addEventListener('change',fUpd)});fUpd();
 document.getElementById('form').onsubmit=e=>{e.preventDefault();openWa(wa(fBuild()))};
 
+/* frase da abordagem: as palavras acendem conforme a rolagem */
+(()=>{const el=document.getElementById('manifesto');if(!el)return;
+ const wrapWords=node=>{[...node.childNodes].forEach(n=>{if(n.nodeType===3){const f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;if(/^\s+$/.test(w))f.appendChild(document.createTextNode(w));else{const sp=document.createElement('span');sp.className='w';sp.textContent=w;f.appendChild(sp)}});n.replaceWith(f)}else wrapWords(n)})};
+ wrapWords(el);const ws=[...el.querySelectorAll('.w')];
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches){ws.forEach(w=>w.classList.add('on'));return}
+ let tick=false;const upd=()=>{tick=false;const r=el.getBoundingClientRect(),vh=innerHeight;const p=Math.min(1,Math.max(0,(vh*.85-r.top)/(r.height+vh*.35)));const k=Math.round(p*ws.length);ws.forEach((w,i)=>w.classList.toggle('on',i<k))};
+ addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});upd();
+})();
 /* barra fixa (celular): aparece quando o botão principal do topo sai da tela e some na seção de contato */
 (()=>{const bar=document.getElementById('sticky');if(!bar)return;let pastHero=false,atContact=false;
  const upd=()=>bar.classList.toggle('on',pastHero&&!atContact);

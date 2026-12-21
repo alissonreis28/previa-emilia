@@ -390,3 +390,69 @@ footer .logo b{font-size:1.3rem}
   .hero .dent-link{margin-top:22px}
   .portrait{width:min(400px,100%,52vh)}
 }
+
+/* ======================= UPGRADE EDITORIAL ======================= */
+/* logo com monograma */
+.logo{flex-direction:row;align-items:center;gap:12px}
+.logo .mono{flex:none;width:42px;height:42px;border-radius:50%;border:1px solid rgba(230,207,162,.45);display:grid;place-items:center;font-family:var(--serif);font-style:italic;font-weight:500;font-size:1.45rem;line-height:1;color:var(--gold2);padding-bottom:2px}
+.logo .logo-t{display:flex;flex-direction:column;line-height:1;font-size:inherit;letter-spacing:0;text-transform:none;color:inherit;margin:0}
+.logo .logo-t span{font-size:.58rem;letter-spacing:.34em;text-transform:uppercase;color:var(--gold2);margin-top:5px}
+footer .logo .mono{display:none}
+.btn .ic-cal{width:18px;height:18px}
+/* botão redondo de WhatsApp no topo (celular) */
+.nav-wa{display:none}
+@media (max-width:900px){
+  .nav-wa{display:grid;place-items:center;margin-left:auto;margin-right:10px;width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--wine)}
+  .nav-wa svg{width:21px;height:21px;fill:currentColor}
+  .logo .mono{width:36px;height:36px;font-size:1.25rem}
+  .menu-open .nav-wa{opacity:0;pointer-events:none}
+}
+/* menu do celular numerado, com linhas finas */
+.drawer{counter-reset:d;justify-content:center;gap:0}
+.drawer a{counter-increment:d;display:flex;align-items:baseline;gap:18px;font-size:2rem;padding:14px 0;border-bottom:1px solid rgba(230,207,162,.14)}
+.drawer a::before{content:"0" counter(d);font-family:var(--sans);font-size:.72rem;letter-spacing:.18em;color:var(--gold);min-width:22px}
+/* fatos objetivos no topo (no lugar dos selos) */
+.facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:0;margin-top:30px}
+.facts div{padding:2px 26px 2px 18px;border-left:1px solid rgba(230,207,162,.3)}
+.facts div:first-child{padding-left:0;border-left:0}
+.facts small{display:block;font-size:.7rem;letter-spacing:.06em;color:rgba(255,255,255,.55);margin-bottom:4px}
+.facts b{font-family:var(--serif);font-weight:500;font-size:1.3rem;line-height:1.1;color:#fff}
+.hero-note{font-size:.74rem;color:rgba(255,255,255,.45);margin-top:16px;max-width:460px}
+@media (max-width:600px){.facts div{padding:2px 12px 2px 12px}.facts b{font-size:1.08rem}.facts small{font-size:.64rem}}
+@media (min-width:901px){.hero .facts{margin-top:26px}}
+/* rótulos de seção numerados, com traço */
+.eyebrow.sec{display:flex;align-items:center;gap:12px}
+.eyebrow.sec::before{content:"";width:28px;height:1px;background:currentColor;opacity:.7}
+.eyebrow.sec .num{font-variant-numeric:tabular-nums;opacity:.75}
+.eyebrow.sec .num::after{content:" ·"}
+/* bloco "Nossa abordagem" */
+.abordagem{background:var(--wine);color:#fff;padding:clamp(90px,12vw,150px) 0}
+.manifesto{font-family:var(--serif);font-weight:500;font-size:clamp(2rem,4.6vw,3.9rem);line-height:1.12;letter-spacing:-.01em;max-width:1040px;margin-top:26px}
+.manifesto .w{color:rgba(255,255,255,.2);transition:color .35s ease}
+.manifesto .w.on{color:#fff}
+.manifesto em .w.on{color:var(--gold)}
+.abordagem-pe{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 40px;margin-top:48px;padding-top:28px;border-top:1px solid rgba(230,207,162,.18)}
+.abordagem-pe p{color:rgba(255,255,255,.65);max-width:520px}
+/* jornada em linhas editoriais numeradas */
+.timeline{grid-template-columns:1fr;gap:0;border-top:1px solid #dccdb7}
+.step{background:none;border:0;border-bottom:1px solid #dccdb7;border-radius:0;padding:30px 4px;display:grid;grid-template-columns:110px minmax(0,1fr) minmax(0,1.4fr) 40px;align-items:center;gap:24px;transition:padding .4s,background .4s}
+.step::before{margin:0;font-size:2.6rem}
+.step h3{margin:0;font-size:1.9rem}
+.step p{font-size:.98rem}
+.step::after{content:"↘";font-size:1.4rem;color:var(--gold);justify-self:end;transition:transform .4s}
+.step:hover{transform:none;box-shadow:none;padding-left:14px;background:rgba(255,255,255,.35)}
+.step:hover::after{transform:translate(3px,3px)}
+@media (max-width:900px){
+  .step{grid-template-columns:56px minmax(0,1fr);gap:6px 14px;padding:24px 0}
+  .step::before{grid-row:span 2;font-size:2rem;align-self:start}
+  .step h3{font-size:1.5rem}
+  .step::after{display:none}
+}
+@media (min-width:901px){
+  .hero{padding-top:100px}
+  .hero h1{font-size:clamp(3.2rem,min(6.6vw,10.8vh),5.4rem);margin:14px 0 18px}
+  .hero p{margin-bottom:26px}
+  .hero-note{margin-top:12px}
+  .hero .dent-link{margin-top:16px}
+  .hero .facts{margin-top:22px}
+}
