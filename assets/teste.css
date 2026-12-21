@@ -82,3 +82,13 @@ html.intro-run .hero h1 .line:nth-child(3) span{animation-delay:3.04s}
 /* "Técnica" maior, em itálico dourado, aparece junto com a primeira letra */
 #intro small{bottom:calc(100% + 6px);font-family:var(--serif);font-style:italic;font-size:clamp(2rem,8.6vw,2.7rem);letter-spacing:.02em;text-transform:none;color:var(--gold2);padding-left:0;line-height:1;animation:dnhFadeT .45s .15s forwards,dnhSobe .45s 1.15s cubic-bezier(.5,0,.2,1) both}
 @keyframes dnhFadeT{to{opacity:1}}
+
+/* leitura dos textos sobre a foto no celular */
+@media (max-width:600px){
+  .ed-foto::before,.ed-foto::after{content:"";position:absolute;left:0;right:0;pointer-events:none}
+  .ed-foto::before{top:0;height:38%;background:linear-gradient(180deg,rgba(26,8,13,.8) 0%,rgba(26,8,13,.4) 45%,rgba(26,8,13,0) 100%)}
+  .ed-foto::after{top:46%;bottom:-90px;background:linear-gradient(180deg,rgba(42,15,22,0) 0%,rgba(42,15,22,.62) 38%,rgba(42,15,22,.62) 66%,rgba(42,15,22,0) 100%)}
+  .hero-ed .eyebrow{position:relative;z-index:2;color:#efdcb4;font-weight:700;text-shadow:0 1px 2px rgba(20,6,10,.9),0 0 14px rgba(20,6,10,.85)}
+}
+.logo-t span,.logo-t b{text-shadow:0 1px 2px rgba(20,6,10,.7),0 0 12px rgba(20,6,10,.6)}
+.logo-t span{color:#efdcb4}
