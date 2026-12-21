@@ -7,7 +7,7 @@ html.intro #intro{display:block;position:fixed;inset:0;z-index:200;cursor:pointe
 #intro .i-half{position:absolute;left:0;right:0;height:50.5%;background:radial-gradient(120% 90% at 50% 100%,#4a1522 0%,var(--wine) 60%,#1a080d 100%);transition:transform .65s cubic-bezier(.7,0,.2,1)}
 #intro .i-top{top:0}
 #intro .i-bot{bottom:0;background:radial-gradient(120% 90% at 50% 0%,#4a1522 0%,var(--wine) 60%,#1a080d 100%)}
-#intro .i-mark{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(300px,62vw);text-align:center;transition:opacity .35s,transform .65s cubic-bezier(.7,0,.2,1)}
+#intro .i-mark{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(340px,70vw);text-align:center;transition:opacity .35s,transform .65s cubic-bezier(.7,0,.2,1)}
 #intro svg{width:100%;height:auto;overflow:visible;display:block}
 #intro .L{transform-box:fill-box;transform-origin:50% 100%;animation:dnhPula .42s cubic-bezier(.3,1.6,.5,1) both}
 #intro .L path{fill:var(--gold2);fill-opacity:0;stroke:var(--gold);stroke-width:5;stroke-dasharray:1;stroke-dashoffset:1;animation:dnhTraco .55s ease-out forwards,dnhCor .3s ease-out forwards}
@@ -66,12 +66,15 @@ html.intro-run .hero h1 .line:nth-child(3) span{animation-delay:2.59s}
 
 /* a sigla se explica: as letras sobem e as palavras descem uma a uma */
 #intro svg{animation:dnhSobe .45s 1.15s cubic-bezier(.5,0,.2,1) both}
-#intro .i-words{list-style:none;position:absolute;left:-30%;right:-30%;top:100%;margin-top:-34px;padding:0;text-align:center}
-#intro .i-words li{font-family:var(--serif);font-size:clamp(1.45rem,6.4vw,1.9rem);line-height:1.25;color:rgba(255,255,255,.92);letter-spacing:.04em;opacity:0;transform:translateY(-14px);animation:dnhPalavra .38s ease-out forwards}
+#intro .i-words{list-style:none;position:absolute;left:0;right:0;top:100%;margin-top:-6px;padding:0;height:2em}
+#intro .i-words li{position:absolute;top:0;translate:-50% 0;white-space:nowrap;font-family:var(--serif);font-size:clamp(1rem,4.4vw,1.25rem);line-height:1.2;color:rgba(255,255,255,.92);letter-spacing:.05em;opacity:0;transform:translateY(-16px);animation:dnhPalavra .4s ease-out forwards}
+#intro .i-words li:nth-child(1){left:13.6%}
+#intro .i-words li:nth-child(2){left:49%}
+#intro .i-words li:nth-child(3){left:84.7%}
 #intro .i-words b{font-weight:500;color:var(--gold2)}
 #intro .i-words li:nth-child(1){animation-delay:1.3s}
 #intro .i-words li:nth-child(2){animation-delay:1.45s}
 #intro .i-words li:nth-child(3){animation-delay:1.6s}
-@keyframes dnhSobe{to{transform:translateY(-46px)}}
+@keyframes dnhSobe{to{transform:translateY(-18px)}}
 @keyframes dnhPalavra{to{opacity:1;transform:none}}
 #intro small{animation:dnhFade .4s .6s forwards,dnhSobe .45s 1.15s cubic-bezier(.5,0,.2,1) both}
