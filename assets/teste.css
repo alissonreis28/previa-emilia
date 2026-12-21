@@ -1,0 +1,65 @@
+/* ===== VERSÃO DE TESTE: abertura DNH + topo editorial ===== */
+
+/* --- abertura DNH --- */
+#intro{display:none}
+html.intro{overflow:hidden}
+html.intro #intro{display:block;position:fixed;inset:0;z-index:200;cursor:pointer}
+#intro .i-half{position:absolute;left:0;right:0;height:50.5%;background:radial-gradient(120% 90% at 50% 100%,#4a1522 0%,var(--wine) 60%,#1a080d 100%);transition:transform .65s cubic-bezier(.7,0,.2,1)}
+#intro .i-top{top:0}
+#intro .i-bot{bottom:0;background:radial-gradient(120% 90% at 50% 0%,#4a1522 0%,var(--wine) 60%,#1a080d 100%)}
+#intro .i-mark{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(300px,62vw);text-align:center;transition:opacity .35s,transform .65s cubic-bezier(.7,0,.2,1)}
+#intro svg{width:100%;height:auto;overflow:visible;display:block}
+#intro .L{transform-box:fill-box;transform-origin:50% 100%;animation:dnhPula .5s cubic-bezier(.3,1.6,.5,1) both}
+#intro .L path{fill:var(--gold2);fill-opacity:0;stroke:var(--gold);stroke-width:5;stroke-dasharray:1;stroke-dashoffset:1;animation:dnhTraco .55s ease-out forwards,dnhCor .3s ease-out forwards}
+#intro .L1 path{animation-delay:0s,.36s}
+#intro .L2 path{animation-delay:.08s,.44s}
+#intro .L3 path{animation-delay:.16s,.52s}
+#intro .L1{animation-delay:.62s}#intro .L2{animation-delay:.76s}#intro .L3{animation-delay:.9s}
+#intro small{display:block;margin-top:18px;font-size:.62rem;letter-spacing:.42em;text-transform:uppercase;color:var(--gold2);opacity:0;animation:dnhFade .4s .6s forwards;padding-left:.42em}
+@keyframes dnhTraco{to{stroke-dashoffset:0}}
+@keyframes dnhCor{to{fill-opacity:1}}
+@keyframes dnhPula{0%{transform:translateY(0)}45%{transform:translateY(-22%)}100%{transform:translateY(0)}}
+@keyframes dnhFade{to{opacity:.8}}
+html.intro-out #intro .i-top{transform:translateY(-100%)}
+html.intro-out #intro .i-bot{transform:translateY(100%)}
+html.intro-out #intro .i-mark{opacity:0;transform:translate(-50%,-50%) scale(1.12)}
+/* o título do topo entra quando a cortina abre */
+html.intro-run .hero h1 .line span{animation-delay:1.45s}
+html.intro-run .hero h1 .line:nth-child(2) span{animation-delay:1.57s}
+html.intro-run .hero h1 .line:nth-child(3) span{animation-delay:1.69s}
+
+/* --- topo editorial --- */
+.hero-ed{position:relative;align-items:flex-end}
+.hero-ed .wrap{display:block;position:relative;z-index:2}
+.hero-ed .ed-txt{max-width:640px}
+.ed-foto{position:absolute;z-index:1;pointer-events:none}
+.ed-foto img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.06);
+  -webkit-mask-image:radial-gradient(ellipse 50% 52% at 54% 44%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 50% 52% at 54% 44%,#000 62%,transparent 100%)}
+.ed-vert{position:absolute;z-index:2;font-size:.62rem;letter-spacing:.38em;text-transform:uppercase;color:rgba(230,207,162,.55);writing-mode:vertical-rl;transform:rotate(180deg)}
+.hero-ed h1{text-shadow:0 2px 30px rgba(26,8,13,.55)}
+
+@media (min-width:901px){
+  .hero-ed{align-items:center}
+  .ed-foto{right:max(-40px,calc(50% - 720px));top:50%;transform:translateY(-46%);height:min(96vh,880px);aspect-ratio:1}
+  .hero-ed h1{font-size:clamp(3.4rem,min(8vw,12.4vh),7rem);white-space:nowrap;margin:12px 0 16px}
+  .hero-ed p{margin-bottom:24px}
+  .ed-vert{right:30px;bottom:130px}
+}
+@media (min-width:901px) and (max-width:1200px){.ed-foto{right:-120px;opacity:.95}}
+
+@media (max-width:900px){
+  .hero-ed{padding-top:0;flex-direction:column;justify-content:flex-start}
+  .ed-foto{position:relative;width:min(100%,560px);aspect-ratio:1;margin:0 auto;flex:none}
+  .ed-foto img{transform:scale(1.1) translateY(4%);-webkit-mask-image:radial-gradient(ellipse 52% 50% at 50% 42%,#000 60%,transparent 100%);mask-image:radial-gradient(ellipse 52% 50% at 50% 42%,#000 60%,transparent 100%)}
+  .hero-ed .wrap{margin-top:-30%}
+  .hero-ed .ed-txt{max-width:none}
+  .ed-vert{right:14px;top:120px}
+}
+@media (max-width:600px){
+  .hero-ed{padding-bottom:60px}
+  .ed-foto{width:100%}
+  .hero-ed .wrap{margin-top:-34%}
+  .hero-ed h1{font-size:clamp(2.7rem,12.4vw,3.4rem)}
+  .ed-vert{display:none}
+}
+@media (prefers-reduced-motion:reduce){#intro{display:none!important}}
