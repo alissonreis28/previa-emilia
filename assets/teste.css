@@ -9,13 +9,13 @@ html.intro #intro{display:block;position:fixed;inset:0;z-index:200;cursor:pointe
 #intro .i-bot{bottom:0;background:radial-gradient(120% 90% at 50% 0%,#4a1522 0%,var(--wine) 60%,#1a080d 100%)}
 #intro .i-mark{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(300px,62vw);text-align:center;transition:opacity .35s,transform .65s cubic-bezier(.7,0,.2,1)}
 #intro svg{width:100%;height:auto;overflow:visible;display:block}
-#intro .L{transform-box:fill-box;transform-origin:50% 100%;animation:dnhPula .5s cubic-bezier(.3,1.6,.5,1) both}
+#intro .L{transform-box:fill-box;transform-origin:50% 100%;animation:dnhPula .42s cubic-bezier(.3,1.6,.5,1) both}
 #intro .L path{fill:var(--gold2);fill-opacity:0;stroke:var(--gold);stroke-width:5;stroke-dasharray:1;stroke-dashoffset:1;animation:dnhTraco .55s ease-out forwards,dnhCor .3s ease-out forwards}
 #intro .L1 path{animation-delay:0s,.36s}
 #intro .L2 path{animation-delay:.08s,.44s}
 #intro .L3 path{animation-delay:.16s,.52s}
-#intro .L1{animation-delay:.62s}#intro .L2{animation-delay:.76s}#intro .L3{animation-delay:.9s}
-#intro small{display:block;margin-top:18px;font-size:.62rem;letter-spacing:.42em;text-transform:uppercase;color:var(--gold2);opacity:0;animation:dnhFade .4s .6s forwards;padding-left:.42em}
+#intro .L1{animation-delay:.55s}#intro .L2{animation-delay:.66s}#intro .L3{animation-delay:.77s}
+#intro small{position:absolute;left:0;right:0;bottom:calc(100% + 14px);font-size:.62rem;letter-spacing:.42em;text-transform:uppercase;color:var(--gold2);opacity:0;animation:dnhFade .4s .6s forwards;padding-left:.42em}
 @keyframes dnhTraco{to{stroke-dashoffset:0}}
 @keyframes dnhCor{to{fill-opacity:1}}
 @keyframes dnhPula{0%{transform:translateY(0)}45%{transform:translateY(-22%)}100%{transform:translateY(0)}}
@@ -24,9 +24,9 @@ html.intro-out #intro .i-top{transform:translateY(-100%)}
 html.intro-out #intro .i-bot{transform:translateY(100%)}
 html.intro-out #intro .i-mark{opacity:0;transform:translate(-50%,-50%) scale(1.12)}
 /* o título do topo entra quando a cortina abre */
-html.intro-run .hero h1 .line span{animation-delay:1.45s}
-html.intro-run .hero h1 .line:nth-child(2) span{animation-delay:1.57s}
-html.intro-run .hero h1 .line:nth-child(3) span{animation-delay:1.69s}
+html.intro-run .hero h1 .line span{animation-delay:2.35s}
+html.intro-run .hero h1 .line:nth-child(2) span{animation-delay:2.47s}
+html.intro-run .hero h1 .line:nth-child(3) span{animation-delay:2.59s}
 
 /* --- topo editorial --- */
 .hero-ed{position:relative;align-items:flex-end}
@@ -63,3 +63,15 @@ html.intro-run .hero h1 .line:nth-child(3) span{animation-delay:1.69s}
   .ed-vert{display:none}
 }
 @media (prefers-reduced-motion:reduce){#intro{display:none!important}}
+
+/* a sigla se explica: as letras sobem e as palavras descem uma a uma */
+#intro svg{animation:dnhSobe .45s 1.15s cubic-bezier(.5,0,.2,1) both}
+#intro .i-words{list-style:none;position:absolute;left:-30%;right:-30%;top:100%;margin-top:-34px;padding:0;text-align:center}
+#intro .i-words li{font-family:var(--serif);font-size:clamp(1.45rem,6.4vw,1.9rem);line-height:1.25;color:rgba(255,255,255,.92);letter-spacing:.04em;opacity:0;transform:translateY(-14px);animation:dnhPalavra .38s ease-out forwards}
+#intro .i-words b{font-weight:500;color:var(--gold2)}
+#intro .i-words li:nth-child(1){animation-delay:1.3s}
+#intro .i-words li:nth-child(2){animation-delay:1.45s}
+#intro .i-words li:nth-child(3){animation-delay:1.6s}
+@keyframes dnhSobe{to{transform:translateY(-46px)}}
+@keyframes dnhPalavra{to{opacity:1;transform:none}}
+#intro small{animation:dnhFade .4s .6s forwards,dnhSobe .45s 1.15s cubic-bezier(.5,0,.2,1) both}
